@@ -1,0 +1,23 @@
+{
+  "repo": "anyunlock-iphone-full",
+  "product": "AnyUnlock",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://toolix.me/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "anyunlock",
+    "iphone-unlock",
+    "ios-device",
+    "mobile-unlock",
+    "screen-time",
+    "itunes-backup",
+    "windows-utility"
+  ],
+  "site": "toolix.me",
+  "product_title": "AnyUnlock Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
